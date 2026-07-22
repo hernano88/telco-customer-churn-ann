@@ -1,0 +1,140 @@
+{
+  "data": {
+    "churn_rate": 0.2658,
+    "invalid_total_charges_rows_removed": 11,
+    "modeled_rows": 7032,
+    "raw_rows": 7043,
+    "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "source": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv"
+  },
+  "generated_at_utc": "2026-07-22T20:05:10.235744+00:00",
+  "libraries": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "scikit_learn": "1.9.0"
+  },
+  "model": {
+    "activation": "relu",
+    "convergence_warning": false,
+    "early_stopping": true,
+    "final_loss": 0.375153,
+    "hidden_layers": [
+      26,
+      15
+    ],
+    "implementation": "sklearn.neural_network.MLPClassifier",
+    "internal_validation_fraction": 0.15,
+    "iterations_completed": 31,
+    "max_iterations": 300,
+    "optimizer": "adam"
+  },
+  "preprocessing": {
+    "feature_names": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges",
+      "InternetService_DSL",
+      "InternetService_Fiber optic",
+      "InternetService_No",
+      "Contract_Month-to-month",
+      "Contract_One year",
+      "Contract_Two year",
+      "PaymentMethod_Bank transfer (automatic)",
+      "PaymentMethod_Credit card (automatic)",
+      "PaymentMethod_Electronic check",
+      "PaymentMethod_Mailed check",
+      "Dependents",
+      "DeviceProtection",
+      "MultipleLines",
+      "OnlineBackup",
+      "OnlineSecurity",
+      "PaperlessBilling",
+      "Partner",
+      "PhoneService",
+      "SeniorCitizen",
+      "StreamingMovies",
+      "StreamingTV",
+      "TechSupport",
+      "gender"
+    ],
+    "input_feature_count": 26,
+    "numeric_scaled": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges"
+    ],
+    "one_hot_encoded": [
+      "InternetService",
+      "Contract",
+      "PaymentMethod"
+    ]
+  },
+  "split": {
+    "fit_rows": 4500,
+    "random_state": 42,
+    "stratified": true,
+    "test_rows": 1407,
+    "validation_rows": 1125
+  },
+  "test": {
+    "default_threshold": {
+      "accuracy": 0.7868,
+      "confusion_matrix": {
+        "false_negative": 208,
+        "false_positive": 92,
+        "true_negative": 941,
+        "true_positive": 166
+      },
+      "f1_churn": 0.5253,
+      "f2_churn": 0.4732,
+      "precision_churn": 0.6434,
+      "predicted_churn_rate": 0.1834,
+      "recall_churn": 0.4439,
+      "roc_auc": 0.8291,
+      "threshold": 0.5
+    },
+    "majority_baseline": {
+      "accuracy": 0.7342,
+      "f1_churn": 0.0,
+      "precision_churn": 0.0,
+      "recall_churn": 0.0,
+      "strategy": "predict no churn for every customer"
+    },
+    "recall_weighted_threshold": {
+      "accuracy": 0.7193,
+      "confusion_matrix": {
+        "false_negative": 75,
+        "false_positive": 320,
+        "true_negative": 713,
+        "true_positive": 299
+      },
+      "f1_churn": 0.6022,
+      "f2_churn": 0.7069,
+      "precision_churn": 0.483,
+      "predicted_churn_rate": 0.4399,
+      "recall_churn": 0.7995,
+      "roc_auc": 0.8291,
+      "threshold": 0.2
+    }
+  },
+  "threshold_selection": {
+    "objective": "maximize validation F2 to weight churn recall more heavily",
+    "selected_threshold": 0.2,
+    "validation_metrics": {
+      "accuracy": 0.7271,
+      "confusion_matrix": {
+        "false_negative": 63,
+        "false_positive": 244,
+        "true_negative": 582,
+        "true_positive": 236
+      },
+      "f1_churn": 0.6059,
+      "f2_churn": 0.7041,
+      "precision_churn": 0.4917,
+      "predicted_churn_rate": 0.4267,
+      "recall_churn": 0.7893,
+      "roc_auc": 0.8297,
+      "threshold": 0.2
+    }
+  }
+}

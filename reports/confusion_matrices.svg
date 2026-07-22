@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500">
+<rect width="980" height="500" fill="#ffffff"/>
+<text x="490" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#172554">Test-set confusion matrices</text>
+<text x="490" y="70" text-anchor="middle" font-family="Arial" font-size="14" fill="#475569">Positive class: customer churn</text>
+<text x="250" y="112" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#172554">Default threshold 0.50</text>
+<text x="250" y="140" text-anchor="middle" font-family="Arial" font-size="13" fill="#475569">Predicted class</text>
+<text x="175" y="168" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">No churn</text>
+<text x="325" y="168" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">Churn</text>
+<text transform="translate(80 300) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="13" fill="#475569">Actual class</text>
+<text x="105" y="245" text-anchor="end" font-family="Arial" font-size="13" fill="#334155">No churn</text>
+<text x="105" y="365" text-anchor="end" font-family="Arial" font-size="13" fill="#334155">Churn</text>
+<rect x="115" y="185" width="145" height="115" rx="8" fill="rgb(147,162,255)" stroke="#94a3b8"/>
+<text x="187.5" y="242" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">941</text>
+<rect x="265" y="185" width="145" height="115" rx="8" fill="rgb(224,239,255)" stroke="#94a3b8"/>
+<text x="337.5" y="242" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">92</text>
+<rect x="115" y="305" width="145" height="115" rx="8" fill="rgb(214,229,255)" stroke="#94a3b8"/>
+<text x="187.5" y="362" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">208</text>
+<rect x="265" y="305" width="145" height="115" rx="8" fill="rgb(218,233,255)" stroke="#94a3b8"/>
+<text x="337.5" y="362" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">166</text>
+<text x="250" y="445" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">Precision 0.643 · Recall 0.444 · F1 0.525</text>
+<text x="710" y="112" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#172554">Recall-weighted threshold 0.20</text>
+<text x="710" y="140" text-anchor="middle" font-family="Arial" font-size="13" fill="#475569">Predicted class</text>
+<text x="635" y="168" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">No churn</text>
+<text x="785" y="168" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">Churn</text>
+<text transform="translate(540 300) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="13" fill="#475569">Actual class</text>
+<text x="565" y="245" text-anchor="end" font-family="Arial" font-size="13" fill="#334155">No churn</text>
+<text x="565" y="365" text-anchor="end" font-family="Arial" font-size="13" fill="#334155">Churn</text>
+<rect x="575" y="185" width="145" height="115" rx="8" fill="rgb(147,162,255)" stroke="#94a3b8"/>
+<text x="647.5" y="242" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">713</text>
+<rect x="725" y="185" width="145" height="115" rx="8" fill="rgb(194,209,255)" stroke="#94a3b8"/>
+<text x="797.5" y="242" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">320</text>
+<rect x="575" y="305" width="145" height="115" rx="8" fill="rgb(224,239,255)" stroke="#94a3b8"/>
+<text x="647.5" y="362" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">75</text>
+<rect x="725" y="305" width="145" height="115" rx="8" fill="rgb(197,212,255)" stroke="#94a3b8"/>
+<text x="797.5" y="362" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#0f172a">299</text>
+<text x="710" y="445" text-anchor="middle" font-family="Arial" font-size="13" fill="#334155">Precision 0.483 · Recall 0.799 · F1 0.602</text>
+</svg>
